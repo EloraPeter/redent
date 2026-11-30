@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Redent
 
-## Getting Started
+A Next.js student academic assistant interface for organizing classes, assignments, routines, and reminders.
 
-First, run the development server:
+## Requirements
 
-```bash
+- Node.js compatible with the installed Next.js version
+- npm
+
+## Local development
+
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the URL printed by Next.js (usually `http://localhost:3000`). Use `npm run build` to create a production build and `npm start` to serve that build. Run `npm run lint` for ESLint.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Main routes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` — product landing page
+- `/login` — login and account entry
+- `/dashboard` — academic dashboard
+- `/reset-password` and `/update-password` — password recovery pages
 
-## Learn More
+## Source layout
 
-To learn more about Next.js, take a look at the following resources:
+- `app/` — App Router pages and layout
+- `components/`, `context/`, `lib/`, and `types/` — shared interface and app code
+- `pages/` — API routes and legacy route handlers
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Review the authentication and persistence configuration before deploying; a successful local build does not configure production identity or data storage.
